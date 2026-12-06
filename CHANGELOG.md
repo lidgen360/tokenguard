@@ -1,5 +1,12 @@
 # Changelog
 
+## Не выпущено
+
+- `tokenguard --help`: раздел «Нашли баг?» со ссылкой на GitHub Issues — заметка просит приложить
+  версию, ОС, шаги и лог.
+- README: блок «Нашли баг?», `.github/ISSUE_TEMPLATE/bug_report.md` и `SECURITY.md`
+  (уязвимости — приватно, через Security Advisories).
+
 ## 0.7.1 — 2026-11-12
 
 - Контекстный хук просит согласие **кнопками**: маркер `[tokenguard-context]` теперь

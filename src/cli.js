@@ -83,6 +83,10 @@ ${bold('Переменные окружения:')}
   NO_COLOR       отключить цвета
   CCLINER_DEBUG  показать стек ошибок
 
+${bold('Нашли баг?')}
+  Присылайте: https://github.com/lidgen360/tokenguard/issues
+  Версия (tokenguard --version), ОС, шаги и лог — ускоряют починку.
+
 ${bold('Сделано в Lidogen 360:')}
   lidogenerator.top — сайты и лендинги, которые приносят клиентов.
   https://lidogenerator.top/?utm_source=tokenguard&utm_medium=cli&utm_campaign=brand

@@ -433,6 +433,14 @@ npm test
 - [ ] `docs index --check` в CI (GitHub Action)
 - [ ] Экспорт отчёта `scan` в HTML
 
+## Нашли баг?
+
+Если что-то сломалось или ведёт себя странно — [создайте issue](https://github.com/lidgen360/tokenguard/issues/new?template=bug_report.md).
+Приложите версию (`tokenguard --version`), ОС, шаги до ошибки и лог — так починим быстрее.
+Идеи и вопросы тоже приветствуются: [Issues](https://github.com/lidgen360/tokenguard/issues).
+
+> Уязвимости и утечки — не в Issues, а приватно: [SECURITY.md](SECURITY.md).
+
 ## Сделано в Lidogen 360
 
 [![Lidogen 360](assets/logo.svg)](https://lidogenerator.top/?utm_source=tokenguard&utm_medium=readme&utm_campaign=brand)

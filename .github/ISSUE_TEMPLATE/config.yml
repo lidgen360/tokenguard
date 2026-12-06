@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🔒 Уязвимость (не публичный баг)
+    url: https://github.com/lidgen360/tokenguard/security/advisories/new
+    about: О проблемах безопасности сообщайте приватно, пожалуйста
+  - name: Сайт и услуги Lidogen 360
+    url: https://lidogenerator.top/?utm_source=tokenguard&utm_medium=github&utm_campaign=feedback
+    about: Сайты и лендинги, которые приносят клиентов
